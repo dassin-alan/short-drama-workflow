@@ -1,0 +1,59 @@
+{
+  "assets": {
+    "skill": "short-drama-assets",
+    "tools": [],
+    "documents": [
+      "剧本.md"
+    ]
+  },
+  "storyboard": {
+    "skill": "short-drama-storyboard",
+    "tools": [],
+    "documents": [
+      "剧本.md",
+      "视觉设定.md"
+    ]
+  },
+  "video-prompts": {
+    "skill": "short-drama-video-prompts",
+    "tools": [],
+    "documents": [
+      "剧本.md",
+      "视觉设定.md",
+      "分镜.md"
+    ]
+  },
+  "review": {
+    "skill": "short-drama-review",
+    "tools": [],
+    "documents": [
+      "剧本.md",
+      "视觉设定.md",
+      "分镜.md",
+      "视频提示词.md"
+    ]
+  },
+  "edit-plan": {
+    "skill": "short-drama-edit",
+    "tools": [],
+    "documents": [
+      "剧本.md",
+      "分镜.md",
+      "视频提示词.md",
+      "剪辑单.md"
+    ]
+  },
+  "render": {
+    "skill": "short-drama-edit",
+    "tools": [
+      "ffmpeg",
+      "ffprobe"
+    ],
+    "documents": [
+      "剧本.md",
+      "分镜.md",
+      "视频提示词.md",
+      "剪辑单.md"
+    ]
+  }
+}

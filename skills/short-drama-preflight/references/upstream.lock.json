@@ -1,0 +1,82 @@
+{
+  "repository": "zenstory-ai/drama-skills",
+  "version": "v0.14.0",
+  "commit": "028d8698c5ce18d66dba4d6e975fa82fb294869e",
+  "license": "MIT",
+  "skills": {
+    "short-drama-assets": {
+      "agents/openai.yaml": "17d8b7e7c7b59ba62e9bbf99b5933f3530def3e3fdc8c0bd82140b7eff01b257",
+      "references/asset-design-guide.md": "51d6146adb805b7c8b008a3458875a67dd57dce78b3bfcaa97f5a3ea07ab9477",
+      "references/continuity-and-locks.md": "16a01e544e9df9e2a843af130dd337362308b569a89839439b6d44d38bd308b8",
+      "references/stage-contract.md": "7dae4b1d3c71fff7b2ca664caed2eee2f0757390af060df0078527174507e84c",
+      "references/voice-direction.md": "fa8da5a9191524617cfe2685e3c401e4a99b640181d7407e70960a600a233c3c",
+      "SKILL.md": "050bbbba6452a35e01e0d0360d2aae650b541db1ec5280d5d368fa16af0fa344"
+    },
+    "short-drama-edit": {
+      "agents/openai.yaml": "620731d51857c619e794ed74b7184c2130e5ffc2532925ebee6bda533034fece",
+      "assets/remotion/package.json": "38e5c63726f694e23252ce7be69cb912e2e0c1445d7c29ed96be70efa2bb7765",
+      "assets/remotion/README.md": "2de52c20be16da8032631b1b9a69bf65a12a6d357abacb7ca1e82931277f28a3",
+      "assets/remotion/remotion.config.ts": "a13e13dc5e99eba7fc8861ba1fbc6c1455fd068801a476432120d663e5ea7145",
+      "assets/remotion/src/font.ts": "a8ee09c81de431ab2b3ba1557304648d767e2a82a3d598f7111f79d7518887a0",
+      "assets/remotion/src/index.ts": "957e481dd33a29b4a55ae0e95dbf763b7e48c37c427ca4bd1275faf34bc07a74",
+      "assets/remotion/src/Overlay.tsx": "5628cfc0686d1d56af48c681df54a19f9a55472d5bcaa88f8a76e09b6d04420b",
+      "assets/remotion/src/Root.tsx": "9dd96973862c0809a0092298a84de743c470d80afc994d4c5e82353737de76d7",
+      "assets/remotion/src/rules.mjs": "0f66b698020e659dfb6242cf8d00fa066b3f765f51a40e782c324efa38571105",
+      "assets/remotion/src/schema.ts": "4d765e258581f3fb06cfacf79e38f02b15dc0aa7387193e33a59ad03e874e035",
+      "assets/remotion/src/screen/Caption.tsx": "29c2b6025dbb92036b2f3d809bc8878338ccc361c6eb6e25a7abb0343d57d733",
+      "assets/remotion/src/screen/Card.tsx": "8b18b12fa3a5a3918e73037c198355aef0fbfeaa32d9bd5caea7e5bd51a95e7c",
+      "assets/remotion/src/screen/chrome.tsx": "31c8bf3ba85d8553c76fd0e63df8ac7f0d2fc0ea1b268914d8f6b8d28d697a09",
+      "assets/remotion/src/screen/CornerChip.tsx": "f6afa67bb140169856d5fe9f925b59c1731d13f5b61f37a337a000a4809893c6",
+      "assets/remotion/src/screen/ScreenText.tsx": "6d03724d7a2b110687e899321a6e3b9611da940b66dc9077ac8ad2ef19f0a0a5",
+      "assets/remotion/src/screen/SystemPanel.tsx": "082e021d08ac5cab9832d21f4e2469c544d85e109e5aca3e89ababa819ace081",
+      "assets/remotion/src/screen/TaskPanel.tsx": "0b0f9124d8f5921c85c7a89696ae75fc321a518e82a466008330d4b23ecca165",
+      "assets/remotion/src/screen/tokens.ts": "0ce93b33ceeb2165e52e734a334df3b6bd0c7c967d1e7928a96f243c2963f671",
+      "assets/remotion/src/Subtitles.tsx": "637692b99cae01548023b911acee8a0308d426dab53c73c4eee215ed921e7e40",
+      "assets/remotion/tsconfig.json": "5a3743bd22076c234e70eba295ba144ebf24feb7f86b90b4c8edb2696edced25",
+      "assets/剪辑单.md": "802613e0c009398dd2cff9a489c9f974d302ef3069fbe972cce91ee40856eb8b",
+      "references/editing-guide.md": "1177599182963a66710b33a4266e1abba9e0c68569592311f971cb08e2960e91",
+      "references/format-spec.md": "68b84f067c119491e8f98eaea1fcec272074142585f0742177baaced0a7e9ca3",
+      "references/stage-contract.md": "22c2c985d3d6ac5aafbab1acd3ef298bd1b1b1f9f9ab63a381a642f21c88799c",
+      "scripts/edit_tool.py": "1db2446fb0e6accd335d6bf7d5aceae42b4b0041a7b65dac5f9c44866a0b5371",
+      "SKILL.md": "690dc996090e8bbac8444a6d99da6c5f974dfd93cf7aa44d08589124281811fa"
+    },
+    "short-drama-review": {
+      "agents/openai.yaml": "920d6ecc66cf8e29fd4bd54830f67077846a41458fcd12b43c6b99bb02939479",
+      "references/anti-template-repair.md": "574d55c681f535c820fee82c0ae1a5d84992debf8f0b4c7af58125e6c938b2c2",
+      "references/generated-media.md": "9b9b6970559e55df51aa666ebcffa05d5dbe75365a38e71dad6ad3d81bd26fcb",
+      "references/rubric-assets-prompts.md": "5af2204bb782dc3aabfd8987fc3765119222c318700226ba6c2ce55dbdd0b22b",
+      "references/rubric-source-analysis.md": "5dc9f6902f17cf861de9f2c482fc93b28ab047b8be25fd2e21ba7e721de6ea81",
+      "references/rubric-story-script.md": "4e4214b40e86b71ab5bb9f1220190173edc096523e570fb31ff66e6d061eb63b",
+      "references/rubric-visual-motion.md": "613a0a626d5fffdb32f716abd01aaaa03fcacb3387a6b0c45b2d235f4f86b250",
+      "references/stage-contract.md": "69f34e7f10efc9aac86149f11a1d79541249140816e4c406b8024b4e189c28a9",
+      "SKILL.md": "e6e19374e281fa191672e922ce343bcb094862b747e551056aa76da02f840c0d"
+    },
+    "short-drama-storyboard": {
+      "agents/openai.yaml": "10dd66679cb878a7b69ff8ed03328fde6aeba7803409195182115bce796b8d8d",
+      "references/blocking-playbooks.md": "6381bc79adda4b8a2a53f6c8766c4efebef92b065f679436fd1438ad29201f34",
+      "references/fight-craft.md": "5204b067db31aabb223bab3e9b7a90f47a1735d647c494b3671d08d93a855273",
+      "references/format-spec.md": "147f9cd8bf7c166e34818b6351d564a83b536b0d5b1089c2e642073a9a5f7efb",
+      "references/keyframe-craft.md": "f06cdec85dc19eed400f5eaf37be7a4e05794a4eb9577aea84df3ed9c81849d5",
+      "references/screenplay-to-keyframe-example.md": "b510d31892e94c676b18a1af8019b45b6b28991b746b1fe21e3edacae9dd0c8a",
+      "references/shot-craft.md": "956f2c64e7eec123a20d52521ad4927b09616667ec0f601df3fd9eb34ae59014",
+      "references/stage-contract.md": "affca08ec1555f6db73bb2312e0fd70f76535347a01107e9892f119597e03d05",
+      "SKILL.md": "dc075ff0e294be9b0ea6e0dc13106d10326eb9b7d751ff980fe4eaca62ac25e8"
+    },
+    "short-drama-video-prompts": {
+      "agents/openai.yaml": "7e95a9f925216134b2e1de56fb032fe651fbe6a4248c375b77663ca0fcd255d0",
+      "references/camera-audio-continuity.md": "22814ff9a69217ef85c8a9d6141f041a6e580962170cb7c2d541d30324841671",
+      "references/format-spec.md": "d98f35a320a3a37d05cebd6abdaf219bc0e1e67b79474a38e16cb4a4ed734724",
+      "references/kling-4.0.md": "aab1ea598040d0b6bce306a23d7b972df653c187514e7e6968a219ade3f0dc44",
+      "references/magi-2.md": "51addc20a77f4b40888cb41a2f0993a3494639cc5e3abe5548e8825f5ec47894",
+      "references/minimax-h3.md": "5536aa95572af88f44d05412ae7d59b8bb1b1145a589be9571015082d61c3a72",
+      "references/model-and-delivery-profiles.md": "6b3bafb7c370a0c82ea8e909ca2f4613f465f3e008873b5fb81eb5af22030304",
+      "references/performance-action-timing.md": "05344fbca5d7df99e587a7a8dd900754dd9baebe65441f372233b8ab3a62d684",
+      "references/seedance-2.0.md": "ed2285b6977bfcfccfdfafb8653dfc3449d75c88a1ef21f6dd331805d6f5ab16",
+      "references/seedance-2.5.md": "f41c3d703abba65a182f2d5792c6c21940feb163febd0de37e86ddce5d4a0fda",
+      "references/stage-contract.md": "c3186b1b2d9a17e6d53bf38cd3fcd780aad1a2127b506bd671586ccfa99c25f3",
+      "references/video-prompt-guide.md": "088c30c82f396458f3c989c7c78125b89e9e0422ad195e9894ff7d90afb1c0e5",
+      "references/wan-3.0.md": "3a79fb1492f951a865adfe77a68278742982714aa2865aa1658c56b5c3dc9e22",
+      "SKILL.md": "39eabd59131e6bf0409e016c6fd250ca2b1291ef0e935d11e22c57aa99b3e631"
+    }
+  }
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Short Drama Preflight"
+  short_description: "Check drama skills, tools and episode handoffs"
+  default_prompt: "Use $short-drama-preflight to check this episode before editing and report what is missing."
