@@ -4,6 +4,18 @@
 
 换电脑、接手项目或准备剪辑前，先确认缺少哪些技能、工具和材料。这个仓库提供原创的 `short-drama-preflight`。它使用 Python 3.10+ 标准库，默认离线，只读检查，不会安装软件、改稿、生成媒体或启动剪辑。
 
+## 成片验收 · 开头正常，片尾损坏
+
+[独立生产检查](skills/production-audit/SKILL.md)核对镜头状态、资产版本、连戏、时间线和成片规格。需要 Python 3.10+、FFmpeg、FFprobe。生成器只在新目录中生成几何图案和静音轨。
+
+~~~sh
+python examples/export-check/generate.py demo-media
+python skills/production-audit/scripts/audit.py examples/export-check/manifest.json demo-media/tail.mp4 --mode sample
+python skills/production-audit/scripts/audit.py examples/export-check/manifest.json demo-media/tail.mp4 --mode full
+~~~
+
+前半秒抽检通过，完整解码预期退出 2。换成 ok.mp4 后全片应有 48 帧。只有全片通过才标记为技术验收通过。原资料预检不变，艺术审片仍由人完成。
+
 ## 试用《末班车的失物箱》
 
 从仓库根目录运行。已安装上游分镜技能时，前两次分镜检查分别应通过和报告缺失视觉设定。

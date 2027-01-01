@@ -1,0 +1,8 @@
+{
+  "export": {"width": 180, "height": 320, "fps": 24, "audio": "aac", "codec": "mpeg4", "container": "mp4"},
+  "versions": {"set": "blue-2"},
+  "shots": [
+    {"id":"wide", "start":0, "frames":24, "state":"approved", "assets":{"set":"blue-2"}, "in":"open", "out":"closed"},
+    {"id":"detail", "start":24, "frames":24, "state":"approved", "assets":{"set":"blue-2"}, "in":"closed", "out":"end"}
+  ]
+}

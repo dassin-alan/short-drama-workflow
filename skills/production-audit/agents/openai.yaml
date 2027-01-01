@@ -1,0 +1,4 @@
+interface:
+  display_name: "Production Audit"
+  short_description: "Verify media decoding and shot continuity"
+  default_prompt: "Use $production-audit to check this export and identify unfinished shots."

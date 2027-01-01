@@ -4,6 +4,18 @@
 
 Find out what is missing before handing a short drama to the next person. The offline [preflight skill](skills/short-drama-preflight/SKILL.md) checks one workstation or episode without installing software, sending prompts, reading draft text or rendering media.
 
+## A good opening can hide a broken ending
+
+The standalone [production audit](skills/production-audit/SKILL.md) compares shot states, asset revisions, continuity, timeline and technical delivery. Use Python 3.10+, FFmpeg and FFprobe on PATH. The generator writes geometric test patterns and silent audio in a new directory.
+
+~~~sh
+python examples/export-check/generate.py demo-media
+python skills/production-audit/scripts/audit.py examples/export-check/manifest.json demo-media/tail.mp4 --mode sample
+python skills/production-audit/scripts/audit.py examples/export-check/manifest.json demo-media/tail.mp4 --mode full
+~~~
+
+Expect a passing half-second sample followed by a blocked full decode. Replace tail with ok for 48 decoded frames. Only a clean full run sets `technical_export_verified`. Earlier preflight commands keep their original behavior. See [format and limits](skills/production-audit/references/guide.md).
+
 ## Try a handoff
 
 Use Python 3.10+ from the repository root. The tool uses only the standard library.
