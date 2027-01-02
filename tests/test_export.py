@@ -53,6 +53,7 @@ class ExportTest(unittest.TestCase):
             root = Path(folder) / "media"
             runpy.run_path(str(EX / "generate.py"))["generate"](root)
             for name, mode, code in [("ok", "full", "PASS"), ("mute", "full", "BLOCKED"),
+                                     ("short-audio", "full", "BLOCKED"),
                                      ("wide", "metadata", "BLOCKED"), ("broken", "metadata", "BLOCKED"),
                                      ("tail", "sample", "PASS"), ("tail", "full", "BLOCKED")]:
                 with self.subTest(name=name, mode=mode):
@@ -60,5 +61,7 @@ class ExportTest(unittest.TestCase):
                     before = hashlib.sha256(p.read_bytes()).digest()
                     report = audit(self.doc, p, mode)
                     self.assertEqual(report["status"], code, report)
+                    if name == "short-audio":
+                        self.assertIn("audio_duration_mismatch", [i[1] for i in report["findings"]])
                     self.assertEqual(report["technical_export_verified"], name == "ok")
                     self.assertEqual(hashlib.sha256(p.read_bytes()).digest(), before)

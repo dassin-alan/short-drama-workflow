@@ -171,6 +171,11 @@ def inspect(path, mode, spec, frames, seconds):
         issues.append(("BLOCKED", "audio_missing_or_wrong", "export"))
     if abs(seconds_total * float(fps) - frames) > 1:
         issues.append(("BLOCKED", "duration_mismatch", "export"))
+    for track in audio:
+        if track.get("duration") not in (None, "N/A"):
+            duration = float(track["duration"])
+            if not math.isfinite(duration) or abs(duration * float(fps) - frames) > 1:
+                issues.append(("BLOCKED", "audio_duration_mismatch", "export"))
     if mode == "metadata":
         return info, issues
     decoder = shutil.which("ffmpeg")
@@ -178,7 +183,7 @@ def inspect(path, mode, spec, frames, seconds):
         return info, issues + [("UNKNOWN", "ffmpeg_missing", "export")]
     limit = ["-t", str(seconds)] if mode == "sample" else []
     cmd = [decoder, "-nostdin", "-v", "error", "-xerror", "-err_detect", "explode",
-           "-threads", "1", *limit, *source, *limit, "-map", "0:" + str(v["index"]), "-map", "0:a?", "-vsync", "0",
+           "-threads", "1", *limit, *source, *limit, "-map", "0:" + str(v["index"]), "-map", "0:a?", "-fps_mode", "passthrough",
            "-progress", "pipe:1", "-f", "null", "-"]
     decoded = execute(cmd)
     counts = [int(x.split("=")[1]) for x in decoded.stdout.splitlines() if x.startswith("frame=")]
