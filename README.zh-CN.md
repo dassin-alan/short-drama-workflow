@@ -32,3 +32,7 @@ python skills/short-drama-preflight/scripts/preflight.py skills --verify --forma
 用 `--skills-root` 指定技能父目录，重复传入可比较多个位置。`--verify` 逐字节核对上游 v0.14.0 的五项技能，未开启时只检查入口等基本条件。输出默认隐藏本机路径。0 表示当前范围通过，1 表示待复核，2 表示阻塞或参数错误，3 表示无法判定。
 
 五个上游技能按需单独安装。详见[使用边界](docs/workflow.md)及[来源声明](THIRD_PARTY_NOTICES.md)。
+
+## 生成剪辑清单
+
+运行 `python skills/production-audit/scripts/audit.py examples/export-check/episode.json --plan`，核对镜头依赖、服装与场景版本、选用素材和模拟费用。两段镜头共 48 帧，结束帧不计入区间。未确认扣费时不得重试，已通过的素材必须先明确标为已替代才能换版。计划检查不访问生成服务。把 `--plan` 换成媒体路径与 `--mode full` 才会验证容器并完整解码。
