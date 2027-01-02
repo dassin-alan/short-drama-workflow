@@ -1,0 +1,69 @@
+{
+  "export": {
+    "width": 180,
+    "height": 320,
+    "fps": 24,
+    "audio": "aac",
+    "codec": "mpeg4",
+    "container": "mp4"
+  },
+  "versions": {
+    "set": "blue-2",
+    "coat": "rust-v2"
+  },
+  "shots": [
+    {
+      "id": "wide",
+      "start": 0,
+      "frames": 24,
+      "state": "approved",
+      "assets": {
+        "set": "blue-2",
+        "coat": "rust-v2"
+      },
+      "in": "open",
+      "out": "closed",
+      "requires": [],
+      "take": "cut-wide"
+    },
+    {
+      "id": "detail",
+      "start": 24,
+      "frames": 24,
+      "state": "approved",
+      "assets": {
+        "set": "blue-2",
+        "coat": "rust-v2"
+      },
+      "in": "closed",
+      "out": "end",
+      "requires": [
+        "wide"
+      ],
+      "take": "cut-detail"
+    }
+  ],
+  "budget_cents": 320,
+  "attempts": [
+    {
+      "id": "cut-wide",
+      "shot": "wide",
+      "state": "accepted",
+      "cost_cents": 100,
+      "assets": {
+        "set": "blue-2",
+        "coat": "rust-v2"
+      }
+    },
+    {
+      "id": "cut-detail",
+      "shot": "detail",
+      "state": "accepted",
+      "cost_cents": 120,
+      "assets": {
+        "set": "blue-2",
+        "coat": "rust-v2"
+      }
+    }
+  ]
+}

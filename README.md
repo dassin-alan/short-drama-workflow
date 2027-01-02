@@ -43,3 +43,7 @@ Exit codes are 0 for pass, 1 for review, 2 for blocked or invalid arguments and 
 ## Attribution
 
 The original contribution here is a preflight tool, workflow guidance, fixtures and tests. Five external skills come from [Drama Skills](https://github.com/zenstory-ai/drama-skills/tree/v0.14.0). They are installed separately. See [upstream skills](docs/upstream-skills.md) and [notices](THIRD_PARTY_NOTICES.md).
+
+## Plan an episode before decoding
+
+Run `python skills/production-audit/scripts/audit.py examples/export-check/episode.json --plan`. The synthetic handoff covers 48 frames with exclusive stops at 24 and 48. Dependencies must occur earlier in timeline order. A selected take must match the approved asset versions. Failed and superseded work still counts against the illustrative 320-cent ceiling. Mark an older take superseded before replacing it. Reconcile an unknown charge before retrying. This offline planner neither submits jobs nor verifies billing. Removing a ledger entry or changing the coat prevents edit output. Pass a media file and `--mode full` instead of `--plan` to decode the final export. The container check distinguishes MP4, MOV and 3GP by primary brand. Metadata alone cannot certify decodability.
